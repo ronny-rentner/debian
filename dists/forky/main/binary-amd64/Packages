@@ -21,39 +21,39 @@ Description: Fast, feature-rich, and cross-platform terminal emulator
 
 Package: parakeet-cli
 Source: parakeet-cpp
-Version: 0.6.1+git20261106.3442a9b-1
+Version: 0.6.1+git20261202.18fd737-1
 Architecture: amd64
 Maintainer: Ronny Rentner <debian@ronny-rentner.de>
-Installed-Size: 59558
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libstdc++6 (>= 14), libvulkan1 (>= 1.2.131.2)
+Installed-Size: 41579
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.3.1), libgomp1 (>= 6), libstdc++6 (>= 14), libvulkan1 (>= 1.2.131.2)
 Homepage: https://github.com/mudler/parakeet.cpp
 Priority: optional
 Section: sound
-Filename: pool/main/p/parakeet-cpp/parakeet-cli_0.6.1+git20261106.3442a9b-1_amd64.deb
-Size: 6364908
-SHA256: 163236e8f4e85a7e0b5169ab0184bdd3a4c2bb6ba9b065df87ed4dfa44b32f5f
-SHA1: 34f7269c85950c4110a3e46aa1f687f83ec4da4d
-MD5sum: 31d98e4e0b005c006d80d66f23438536
+Filename: pool/main/p/parakeet-cpp/parakeet-cli_0.6.1+git20261202.18fd737-1_amd64.deb
+Size: 5111012
+SHA256: 64155842bce58080053e3c604fe5a9f9f0560289c128f190c34cb940bff09b85
+SHA1: 3c294afa3b7bec56b5120ed026d46f6e935493dc
+MD5sum: cade07fadd638284f1e5d8cbc3107a7b
 Description: NVIDIA Parakeet speech recognition command line tool
  parakeet-cli transcribes WAV files with NVIDIA NeMo Parakeet models
  converted to GGUF, running on the CPU or a Vulkan GPU through ggml.
 
 Package: parakeet-server
 Source: parakeet-cpp
-Version: 0.6.1+git20261106.3442a9b-1
+Version: 0.6.1+git20261202.18fd737-1
 Architecture: amd64
 Maintainer: Ronny Rentner <debian@ronny-rentner.de>
-Installed-Size: 58984
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libstdc++6 (>= 14), libvulkan1 (>= 1.2.131.2)
-Recommends: curl
+Installed-Size: 41082
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.9), libstdc++6 (>= 14), libvulkan1 (>= 1.2.131.2)
+Recommends: curl, libicu78
 Homepage: https://github.com/mudler/parakeet.cpp
 Priority: optional
 Section: sound
-Filename: pool/main/p/parakeet-cpp/parakeet-server_0.6.1+git20261106.3442a9b-1_amd64.deb
-Size: 6144448
-SHA256: e46122cfe80af1a393bcf8146bd4d5192b23e696ff021abab33df923271fba42
-SHA1: 33358aad1ca868a54c1e8db81951ae3c83188635
-MD5sum: f333686219ab1227bb7f3240638064a5
+Filename: pool/main/p/parakeet-cpp/parakeet-server_0.6.1+git20261202.18fd737-1_amd64.deb
+Size: 4889004
+SHA256: 3a680f4dcb5501e6c5eb771f630c86edd4e14fe9e18c622419a30b33691711b4
+SHA1: a8060524f94442335d23482d774b977ffd5048ef
+MD5sum: 294e604db706515189b6939633eac230
 Description: NVIDIA Parakeet speech recognition HTTP server
  parakeet-server answers POST /v1/audio/transcriptions like the OpenAI
  API, with phrase boosting, model selection per request and unloading of
