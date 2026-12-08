@@ -19,6 +19,32 @@ Description: Fast, feature-rich, and cross-platform terminal emulator
  available, they all force you to choose between speed, features, or native
  UIs. Ghostty provides all three.
 
+Package: gir1.2-gtk-3.0
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 983
+Depends: gir1.2-atk-1.0, gir1.2-cairo-1.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-pango-1.0, gir1.2-xlib-2.0, libgtk-3-0t64 (>= 3.24.30)
+Provides: gir1.2-gdk-3.0 (= 3.24.52-4), gir1.2-gdkx11-3.0 (= 3.24.52-4)
+Multi-Arch: same
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: introspection
+Filename: pool/main/g/gtk+3.0/gir1.2-gtk-3.0_3.24.52-4_amd64.deb
+Size: 214860
+SHA256: cfef7fce0e75233dd95566f2c84a6595a43ddf4bfa0bca006d3274a5e4b144f5
+SHA1: 891ac86bf01c1287ed793fce3768ef29e2ea9781
+MD5sum: a34b8775d46c726038ad6f2a3728ccef
+Description: GTK graphical user interface library -- gir bindings
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package can be used by other packages using the GIRepository format to
+ generate dynamic bindings.
+
 Package: gir1.2-gtk-4.0
 Source: gtk4
 Version: 4.24.1+ds-2
@@ -44,6 +70,31 @@ Description: GTK graphical user interface library -- gir bindings
  .
  This package can be used by other packages using the GIRepository format to
  generate dynamic bindings.
+
+Package: gtk-3-examples
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 11029
+Depends: libgtk-3-0t64 (= 3.24.52-4), dconf-gsettings-backend | gsettings-backend, libatk1.0-0t64 (>= 2.12.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.60.0), libharfbuzz0b (>= 0.9.9), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.18.0), libx11-6
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: x11
+Filename: pool/main/g/gtk+3.0/gtk-3-examples_3.24.52-4_amd64.deb
+Size: 1746500
+SHA256: e308beaaf73423b482948264e55f406b49d49770ec47f09c1af2151e4b24d479
+SHA1: a921c8cb9c3416dcecb8065f1aa44c7984bbc382
+MD5sum: 2c03b1700f1c54ab09aaee3b59e56bdb
+Description: example files for GTK 3
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the example files and a demonstration program
+ for GTK3. It also contains the installed tests.
+Commands: gtk3-demo, gtk3-demo-application, gtk3-icon-browser, gtk3-widget-factory
 
 Package: gtk-4-examples
 Source: gtk4
@@ -97,6 +148,210 @@ Description: icon theme caching utility
  format of the cache files allows them to be mmap()ed shared between multiple
  applications, the overall memory consumption is reduced as well.
 Commands: gtk-update-icon-cache, gtk4-update-icon-cache, update-icon-caches
+
+Package: libgail-3-0t64
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 117
+Depends: at-spi2-core, libgtk-3-0t64 (= 3.24.52-4), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.14.0)
+Provides: libgail-3-0 (= 3.24.52-4)
+Multi-Arch: same
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: libs
+Filename: pool/main/g/gtk+3.0/libgail-3-0t64_3.24.52-4_amd64.deb
+Size: 35492
+SHA256: 7762e0b640e63bab084f44032249e71b41565ea26c797c321c7c2b679c59f2e1
+SHA1: 10625824212f230432a4247bb9dbfa23b15b1e62
+MD5sum: f71ef287aa6c884c063e1220bb23ad72
+Description: GNOME Accessibility Implementation Library -- shared libraries
+ Gail implements ATK interfaces for GTK widgets which are dynamically
+ loadable at runtime by a GTK application. Once loaded, those parts of
+ an application that use standard GTK widgets will have a basic level
+ of accessibility, without the need to modify the application at all.
+ .
+ This package contains the shared library.
+
+Package: libgail-3-dev
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 92
+Depends: libatk1.0-dev, libgail-3-0t64 (= 3.24.52-4), libgtk-3-dev (= 3.24.52-4), pkgconf
+Suggests: libgail-3-doc
+Multi-Arch: same
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: libdevel
+Filename: pool/main/g/gtk+3.0/libgail-3-dev_3.24.52-4_amd64.deb
+Size: 27392
+SHA256: da07d9b3ab5b0949ed6c2faf554ca299cd45aae83e68b23dfbf47408f9ea3afe
+SHA1: cdaccfd99b8fb2d9877a7f09dcc29c3ef81ab455
+MD5sum: 57b10cd8a53b5e4bd12a9fdcfa2f8173
+Description: GNOME Accessibility Implementation Library -- development files
+ Gail implements ATK interfaces for GTK widgets which are dynamically
+ loadable at runtime by a GTK application. Once loaded, those parts of
+ an application that use standard GTK widgets will have a basic level
+ of accessibility, without the need to modify the application at all.
+ .
+ This package contains the development files for Gail.
+
+Package: libgail-3-doc
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 150
+Multi-Arch: foreign
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: doc
+Filename: pool/main/g/gtk+3.0/libgail-3-doc_3.24.52-4_all.deb
+Size: 35532
+SHA256: 4ba8627441ce5bed3805ca1d3699a62cccd5722d2aa87b7fe025dc6e05ea2735
+SHA1: 15e023de15e84d65ed73c495de2971bfd8b2ffa7
+MD5sum: b4e4b2299d050d0f9db55f9b5e29abb9
+Description: documentation files of the Gail library
+ Gail implements ATK interfaces for GTK widgets which are dynamically
+ loadable at runtime by a GTK application. Once loaded, those parts of
+ an application that use standard GTK widgets will have a basic level
+ of accessibility, without the need to modify the application at all.
+ .
+ This package contains the documentation files for Gail.
+
+Package: libgtk-3-0t64
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 9251
+Depends: adwaita-icon-theme, gsettings-desktop-schemas, hicolor-icon-theme, libgtk-3-common (>= 3.24.52), shared-mime-info, libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 2.35.1), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libcloudproviders0 (>= 0.3.2), libcolord2 (>= 0.1.10), libcups2t64 (>= 1.7.0), libepoxy0 (>= 1.4.3), libfontconfig1 (>= 2.12.6), libfribidi0 (>= 0.19.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.78.0), libharfbuzz0b (>= 2.2.0), libpango-1.0-0 (>= 1.45.5), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.37.2), libwayland-client0 (>= 1.23), libwayland-cursor0 (>= 1.23), libwayland-egl1 (>= 1.23), libx11-6 (>= 2:1.4.99.1), libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.5.0)
+Recommends: ibus-gtk3, libgtk-3-bin, librsvg2-common
+Suggests: gvfs
+Breaks: libgtk-layer-shell0 (<< 0.9.0)
+Provides: gtk3-binver-3.0.0, libgtk-3-0 (= 3.24.52-4)
+Multi-Arch: same
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: libs
+Filename: pool/main/g/gtk+3.0/libgtk-3-0t64_3.24.52-4_amd64.deb
+Size: 2896048
+SHA256: 635ef0b59a6dab4e661aea29ee8e6ee4ef1e895832a6106e425ce8d1ae237b81
+SHA1: 068253b69ae9cc9ac90e0ad780e7f6e6198f2a81
+MD5sum: 9a08abfac75962d04d84542b6d37b6ef
+Description: GTK graphical user interface library
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the shared libraries.
+
+Package: libgtk-3-bin
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 303
+Depends: gtk-update-icon-cache, libgtk-3-0t64 (>= 3.24.52-4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0)
+Multi-Arch: foreign
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: misc
+Filename: pool/main/g/gtk+3.0/libgtk-3-bin_3.24.52-4_amd64.deb
+Size: 77244
+SHA256: db3bf8547d2adf5960cde43df222e6e1e57e7395680a055ddf66c22c0a1c9a05
+SHA1: 0d40c5be0a962f9d299d5f8f2a77b46adb38c945
+MD5sum: a29c80a1772685bf121f3abc1866219d
+Description: programs for the GTK graphical user interface library
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the utilities which are used by the libraries
+ and other packages.
+Commands: broadwayd, gtk-builder-tool, gtk-encode-symbolic-svg, gtk-launch, gtk-query-settings
+
+Package: libgtk-3-common
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 31460
+Depends: dconf-gsettings-backend | gsettings-backend
+Recommends: libgtk-3-0t64
+Multi-Arch: foreign
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: misc
+Filename: pool/main/g/gtk+3.0/libgtk-3-common_3.24.52-4_all.deb
+Size: 4928160
+SHA256: 21bceca4fbbce62abaac7c2720a82a68d0aa2ac4d85ae9ab0b1d9503dbb132cb
+SHA1: 6b1ef5e2c8dae20f3872d12ccd892aab860a5bfb
+MD5sum: 66bf6442d474d5407bcd17f67844e39b
+Description: common files for the GTK graphical user interface library
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the common files which the libraries need.
+
+Package: libgtk-3-dev
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 14079
+Depends: libatk-bridge2.0-dev, libatk1.0-dev, libcairo2-dev, libegl1-mesa-dev, libepoxy-dev, libfontconfig-dev, libfribidi-dev, libgdk-pixbuf-2.0-dev, libglib2.0-dev, libgtk-3-0t64 (= 3.24.52-4), libpango1.0-dev, libwayland-dev (>= 1.23), libx11-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxi-dev, libxinerama-dev, libxkbcommon-dev, libxrandr-dev, pkgconf, wayland-protocols (>= 1.41), libcloudproviders-dev (>= 0.3.2), gir1.2-atk-1.0-dev, gir1.2-cairo-1.0-dev, gir1.2-gdkpixbuf-2.0-dev, gir1.2-gio-2.0-dev, gir1.2-gtk-3.0 (= 3.24.52-4), gir1.2-pango-1.0-dev, gir1.2-xlib-2.0-dev
+Suggests: libgtk-3-doc
+Provides: gir1.2-gdk-3.0-dev (= 3.24.52-4), gir1.2-gdkx11-3.0-dev (= 3.24.52-4), gir1.2-gtk-3.0-dev (= 3.24.52-4)
+Multi-Arch: same
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: libdevel
+Filename: pool/main/g/gtk+3.0/libgtk-3-dev_3.24.52-4_amd64.deb
+Size: 1120356
+SHA256: bfa5b7b31bcd020800f0493a95cb36f672035122bf706cb9a31b929a8f206723
+SHA1: 472e2f4b8c1285070bcdb90bfa88a8fc751a2d79
+MD5sum: c7f68f2a512ae38fb276947b2a596870
+Description: development files for the GTK library
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the header and development files which are
+ needed for building GTK applications.
+
+Package: libgtk-3-doc
+Source: gtk+3.0
+Version: 3.24.52-4
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 23707
+Recommends: libatk1.0-doc, libglib2.0-doc, libpango1.0-doc
+Multi-Arch: foreign
+Homepage: https://www.gtk.org/
+Priority: optional
+Section: doc
+Filename: pool/main/g/gtk+3.0/libgtk-3-doc_3.24.52-4_all.deb
+Size: 3315028
+SHA256: 1bc4702ef6bf6e79be9dd3de101a9346a82a89cd0dd5e13f287307741d9e5206
+SHA1: 009dcc5613e94cc0c06835f00093fed2573ffa0e
+MD5sum: 97ed711681e0eee7fc856b200949125f
+Description: documentation for the GTK graphical user interface library
+ GTK is a multi-platform toolkit for creating graphical user
+ interfaces. Offering a complete set of widgets, GTK is suitable
+ for projects ranging from small one-off tools to complete application
+ suites.
+ .
+ This package contains the HTML documentation for the GTK library
+ in /usr/share/doc/libgtk-3-doc/ .
 
 Package: libgtk-4-1
 Source: gtk4
