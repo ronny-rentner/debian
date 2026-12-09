@@ -1,19 +1,19 @@
 Origin: ronny-rentner
 Label: ronny-rentner
 Codename: forky
-Date: Tue, 08 Dec 2026 14:48:23 UTC
+Date: Wed, 09 Dec 2026 18:13:35 UTC
 Architectures: amd64
 Components: main
 Description: Debian packages for forky maintained by Ronny Rentner
 MD5Sum:
- 63604f027b9f8a2582d170e0404e8cf1 28124 main/binary-amd64/Packages
- a6d71f0ad79573655a57517efe1cd8e7 6633 main/binary-amd64/Packages.gz
+ 60503b3b40be2826e08fb4723b636192 28112 main/binary-amd64/Packages
+ 3bea26a3bcef69b82cae3705167082ae 6621 main/binary-amd64/Packages.gz
  7339443df2fed52785b072c2e04777bf 141 main/binary-amd64/Release
 SHA1:
- 6f1054a8a88827f47a80733814f1501490382ec8 28124 main/binary-amd64/Packages
- 41c0c0536af3af0231f78feb2334fb0d672a701d 6633 main/binary-amd64/Packages.gz
+ 27302ad154b5d27fd44b6bef26222ad5f9187864 28112 main/binary-amd64/Packages
+ 294c4aa77bea12223d840a375c867a2635014fdb 6621 main/binary-amd64/Packages.gz
  6156ee2a4d05a9917f12e2cd644a62ec57e22ea9 141 main/binary-amd64/Release
 SHA256:
- 7f581ec26fa6d9a86aa63ccd558d230f24ae85937fde470fd4328e3fc8609a04 28124 main/binary-amd64/Packages
- 6646a073d263a5b6a92dbfe3dfc32a63e7286bb277dc1870fbe46a50cd545b46 6633 main/binary-amd64/Packages.gz
+ 4ed3a22ecc4483c13b85beee1ef876dd506dcc54eafd80d8dc80e7013045da3c 28112 main/binary-amd64/Packages
+ 49558f424623f904b6a143723da03482fdeea5bad1be9b8af57e4f645afbc7ab 6621 main/binary-amd64/Packages.gz
  35cd2714f1a2c012ef0c09b04ec50256551b1a1decef1fbce545ca96237782b5 141 main/binary-amd64/Release

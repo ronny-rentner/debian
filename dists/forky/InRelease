@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: ronny-rentner
 Label: ronny-rentner
 Codename: forky
-Date: Tue, 08 Dec 2026 14:48:23 UTC
+Date: Wed, 09 Dec 2026 18:13:35 UTC
 Architectures: amd64
 Components: main
 Description: Debian packages for forky maintained by Ronny Rentner
 MD5Sum:
- 63604f027b9f8a2582d170e0404e8cf1 28124 main/binary-amd64/Packages
- a6d71f0ad79573655a57517efe1cd8e7 6633 main/binary-amd64/Packages.gz
+ 60503b3b40be2826e08fb4723b636192 28112 main/binary-amd64/Packages
+ 3bea26a3bcef69b82cae3705167082ae 6621 main/binary-amd64/Packages.gz
  7339443df2fed52785b072c2e04777bf 141 main/binary-amd64/Release
 SHA1:
- 6f1054a8a88827f47a80733814f1501490382ec8 28124 main/binary-amd64/Packages
- 41c0c0536af3af0231f78feb2334fb0d672a701d 6633 main/binary-amd64/Packages.gz
+ 27302ad154b5d27fd44b6bef26222ad5f9187864 28112 main/binary-amd64/Packages
+ 294c4aa77bea12223d840a375c867a2635014fdb 6621 main/binary-amd64/Packages.gz
  6156ee2a4d05a9917f12e2cd644a62ec57e22ea9 141 main/binary-amd64/Release
 SHA256:
- 7f581ec26fa6d9a86aa63ccd558d230f24ae85937fde470fd4328e3fc8609a04 28124 main/binary-amd64/Packages
- 6646a073d263a5b6a92dbfe3dfc32a63e7286bb277dc1870fbe46a50cd545b46 6633 main/binary-amd64/Packages.gz
+ 4ed3a22ecc4483c13b85beee1ef876dd506dcc54eafd80d8dc80e7013045da3c 28112 main/binary-amd64/Packages
+ 49558f424623f904b6a143723da03482fdeea5bad1be9b8af57e4f645afbc7ab 6621 main/binary-amd64/Packages.gz
  35cd2714f1a2c012ef0c09b04ec50256551b1a1decef1fbce545ca96237782b5 141 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEUJ8gB7CARmgBwSusiulzSH/65W4FAmsYGLcACgkQiulzSH/6
-5W7A1Q//XAXV8lqP5+70VM9ituVlxK17/xdo9ocga3P2VhpgNumHk6OHe540gqi3
-Vh0gXxGUTljzALOuGcYOhk6nqOcmV6fBKW+AAV2NdXG5/yY77npHVvSg/8JcnRgb
-It9+V9CQA/xzXCkS+c+MZ+TnuysNjekTsALxwg34rm4uEFP5mXNBUMW0BkENeFP3
-9hDNax+jm7UG3Jb6dtZ3E/lP0XGVnmk+CotWOq4vrfxeiBEdWDAJaK6aGFW46OkN
-qg9VEQ/ZWk5YHweAFI4mH8Xki+K1C3IUqJDiYnANCYnd1SlUFPQTOjWE6OJ/c6ss
-kniZGHsembJY4lgzsSUijqyUa7BHqEv+/uFAjwWURXN9fNIIyj0OOdRtx2O5CW8M
-Femv4/g0AXOY3P6TeXjL6PCEquaa8q92fdhTKJcHiiuet9cbfBnuVuMeuqsBVAb2
-zcPBCKkk6R5rRI52Ougt95bhsQGatfpYPaEwoaeQjUW9yIs/bYpEhniQbwa77GyE
-ALfsA+VQOHASXWPPQc4G21dRJOHM6afSOcgQ4DM4QG5ouLqKhk4cJShrjPft2orC
-LhacZAgZIUSats7oJQwvijP1zTg4fcQgkz0smdmSFz9ITJWf3XkBAloiwH6WZjHN
-VlIqeVPv3U8up9C9YSD/6HDUDMzv/qcINtExuomk0a0mNFPCS+M=
-=QoB8
+iQIzBAEBCgAdFiEEUJ8gB7CARmgBwSusiulzSH/65W4FAmsZmk8ACgkQiulzSH/6
+5W70gg/9FOzZgxEq+07+M92m2CvkUdo/dj6AeRpIEINGlWhBONovExifD8MonoJl
+CenKzH1zdW7XNew1DLXnfzhSgZSLpMLICW/mEccqt07csEhUD3HvZL55bRsJ7f+m
+Y9sTbpwtu7WIch27eSLt0dvNo+3uZzvoI3pSH6JZrHYL9CbnmUizJWOmKsDTpl2M
+KM1k8TAECX+2GvqytYlf63eE36LQ3IMX9jHq7TNGg4wvxGLDlUNhVfOzlrfDER+I
+dzsaoby18/SjWd6ujNB60rVK3Ru8FgDAVOlzqA526kqOwKhV/UOpSyY6PcMoyyVl
+/3uNLlOwkpA8sI1Jzz17q/3BAZOJdob9rxR5wq1CYdqtOIDxDBkWX/yKh5Z+MOfZ
+nJm+TDZFVqH3+8LW3XRmafYkSUFXOlU7POaGR5nVOU09fuqQP85UQEXZhDpgemWF
+SQ7wcjsjsXlg2eA9/JFVfizi2m4cSJAhd0+yO9wAqfCosH6NTli/i1agYR/2Q5Oe
+vaKN0ZbFKtsusH+dHFqzNuUNOyhJqIPLOfGoQgQJdiOWKSHKFiH15lw8KVrWNNcy
+Z/AGvDXh1c6fYPQCUqAlOXMV0k3PDp/Ti/sGuh11fVbCDIZcFyO+xumYXalCaIo3
+kTGpLF1seyI1MwH7ehkGsK6eNLUjq4cthVjbwrpaj2r+Tgn0kyc=
+=HS06
 -----END PGP SIGNATURE-----
