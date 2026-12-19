@@ -1,18 +1,18 @@
 Package: ghostty
-Version: 1.4.0-16
+Version: 1.4.0-17
 Architecture: amd64
 Maintainer: Ronny Rentner <debian@ronny-rentner.de>
-Installed-Size: 38404
+Installed-Size: 38405
 Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.43), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.21.5), libgtk4-layer-shell0 (>= 1.0.2), libharfbuzz0b (>= 0.9.42), libhwy1t64 (>= 1.0.0), libonig5 (>= 6.9.5), libsimdutf39 (>= 9.5.0), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.357.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.9.91), libx11-6
 Provides: x-terminal-emulator
 Homepage: https://ghostty.org/
 Priority: optional
 Section: utils
-Filename: pool/main/g/ghostty/ghostty_1.4.0-16_amd64.deb
-Size: 19125968
-SHA256: c5c8fc3fd60d4caa823f79a29dffc9c09aa5406787fdad9ea243aa60faeba1e7
-SHA1: eae12087ab3f9e5f4bb8437c7e5c68dba8cdb062
-MD5sum: e7770b43cb311f755ed15e174e478c89
+Filename: pool/main/g/ghostty/ghostty_1.4.0-17_amd64.deb
+Size: 19125928
+SHA256: 04e7257ad5e7ae25b545a6d664877581856a4f23b06ec582720061b80b60b1a1
+SHA1: e94288d466ee0b67bb7fdb73fa0cde1b9853f9c8
+MD5sum: cbded4e0bb972af4dae26f26c52f14af
 Description: Fast, feature-rich, and cross-platform terminal emulator
  Ghostty is a terminal emulator that differentiates itself by being fast,
  feature-rich, and native. While there are many excellent terminal emulators
