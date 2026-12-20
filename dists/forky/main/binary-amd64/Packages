@@ -71,6 +71,81 @@ Description: GTK graphical user interface library -- gir bindings
  This package can be used by other packages using the GIRepository format to
  generate dynamic bindings.
 
+Package: gir1.2-mutter-51
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 557
+Depends: libmutter-51-0 (= 51.2-1~hero1), gir1.2-atk-1.0, gir1.2-gdesktopenums-3.0 (>= 51~rc), gir1.2-gio-2.0, gir1.2-gl-1.0, gir1.2-gobject-2.0, gir1.2-graphene-1.0, gir1.2-pango-1.0, gir1.2-xfixes-4.0, gir1.2-xlib-2.0
+Breaks: gnome-shell (<< 51.0~)
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: introspection
+Filename: pool/main/m/mutter/gir1.2-mutter-51_51.2-1~hero1_amd64.deb
+Size: 136612
+SHA256: e6e27a534f32f1d6b824b268ab8d067aad981303b19f393f837befe878148dfd
+SHA1: 9df6b1e6ace164a24bd945824ea0ad549a6594c8
+MD5sum: 389e76b8bfdc40827b9fde4aa3914e5c
+Description: GObject introspection data for Mutter
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the GObject introspection data which may be
+ used to generate dynamic bindings.
+
+Package: gnome-shell
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 7849
+Depends: evolution-data-server-common, gir1.2-accountsservice-1.0, gir1.2-adw-1, gir1.2-atk-1.0, gir1.2-atspi-2.0, gir1.2-gcr-4 (>= 3.90.0), gir1.2-gdesktopenums-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gdm-1.0 (>= 47.0-4~), gir1.2-geoclue-2.0, gir1.2-glib-2.0 (>= 2.86.0), gir1.2-gly-2 (>= 2.0), gir1.2-gnomebg-4.0, gir1.2-gnomeqr-4.0, gir1.2-gnomebluetooth-3.0 (>= 42.3), gir1.2-gnomedesktop-4.0 (>= 40), gir1.2-graphene-1.0, gir1.2-gstreamer-1.0, gir1.2-gtk-4.0, gir1.2-gudev-1.0, gir1.2-gweather-4.0 (>= 4.1), gir1.2-freedesktop, gir1.2-ibus-1.0, gir1.2-mutter-51 (>= 51.0-2~), gir1.2-nm-1.0, gir1.2-nma4-1.0 (>= 1.10.4), gir1.2-pango-1.0, gir1.2-polkit-1.0, gir1.2-rsvg-2.0 (>= 2.46), gir1.2-soup-3.0, gir1.2-upowerglib-1.0, gjs (>= 1.90), gnome-control-center (>= 1:46), gnome-settings-daemon (>= 49), gnome-shell-common (= 51.2-1~hero1), gsettings-desktop-schemas (>= 51), gstreamer1.0-pipewire (>= 0.3.49), libglib2.0-bin (>= 2.86.0), python3, tecla, dconf-gsettings-backend | gsettings-backend, libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libecal-2.0-3 (>= 3.45), libedataserver-1.2-28 (>= 3.45), libgcr-4-4 (>= 3.90.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libgirepository-2.0-0 (>= 2.86.0), libgjs0 (>= 1.90), libglib2.0-0t64 (>= 2.86.0), libgnome-autoar-0-0 (>= 0.1.1), libgnome-desktop-4-2t64 (>= 40), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.6), libmutter-51-0 (>= 51.0-2~), libnm0 (>= 1.4.0), libpango-1.0-0 (>= 1.37.5), libpipewire-0.3-0t64 (>= 0.3.49), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), librsvg2-2 (>= 2.52.5), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.0.3), libsystemd0, libx11-6, libxext6, libxfixes3
+Recommends: bolt, evolution-data-server (>= 3.45), gdm3, gnome-browser-connector, gnome-remote-desktop, gnome-menus, gnome-user-docs, ibus, iio-sensor-proxy, power-profiles-daemon, switcheroo-control, unzip
+Suggests: gir1.2-malcontent-0, gir1.2-telepathyglib-0.12, gir1.2-telepathylogger-0.2
+Breaks: gnome-session (<< 49~beta~), gnome-shell-extension-appindicator (<< 50), gnome-shell-extension-dash-to-panel (<< 55), gnome-shell-extension-dashtodock (<< 79), gnome-shell-extension-desktop-icons (<< 21.04), gnome-shell-extension-desktop-icons-ng (<< 46+really47.0.2-2), gnome-shell-extension-taskbar (<< 57.0-2.1~), gnome-shell-extension-top-icons-plus (<< 27-3~), gnome-shell-extension-workspaces-to-dock (<< 54~), gnome-shell-extensions (<< 40.0~)
+Provides: notification-daemon, polkit-1-auth-agent
+Homepage: https://gitlab.gnome.org/GNOME/gnome-shell
+Priority: optional
+Section: gnome
+Filename: pool/main/g/gnome-shell/gnome-shell_51.2-1~hero1_amd64.deb
+Size: 996260
+SHA256: e66bbf0f01334a7a80e53abc43ffc303408a24db133187b205a8ac44ba98a87f
+SHA1: e1755e15bfd03cf215b077f3b708ca96f5c80f6d
+MD5sum: 7a96cac11077b718120b29ce4d4911ae
+Description: graphical shell for the GNOME desktop
+ The GNOME Shell provides core interface functions like switching
+ windows, launching applications or see your notifications. It takes
+ advantage of the capabilities of modern graphics hardware and
+ introduces innovative user interface concepts to provide a
+ delightful and easy to use experience. GNOME Shell is the defining
+ technology of the GNOME 3 user experience.
+
+Package: gnome-shell-common
+Source: gnome-shell
+Version: 51.2-1~hero1
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 8240
+Depends: dconf-gsettings-backend | gsettings-backend
+Breaks: gnome-session-common (<< 50~alpha)
+Homepage: https://gitlab.gnome.org/GNOME/gnome-shell
+Priority: optional
+Section: gnome
+Filename: pool/main/g/gnome-shell/gnome-shell-common_51.2-1~hero1_all.deb
+Size: 1020792
+SHA256: 4a874f4e8e9e11b495378f6ab4c954494e4d229e8f2dde3d2e54a1bed8ca12f8
+SHA1: 15613164e55112d8657d07e4e676e54e614813d8
+MD5sum: 906917519059db9deba1d6aaa00244c9
+Description: common files for the GNOME graphical shell
+ This package contains translations and data files for the GNOME shell.
+
 Package: gtk-3-examples
 Source: gtk+3.0
 Version: 3.24.52-5
@@ -484,6 +559,241 @@ Description: documentation for the GTK graphical user interface library
  .
  This package contains the HTML documentation for the GTK library
  in /usr/share/doc/libgtk-4-doc/ .
+
+Package: libmutter-51-0
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 5389
+Depends: adwaita-icon-theme, gsettings-desktop-schemas (>= 51~alpha), mutter-common (>= 51.2), mutter-common-bin (>= 51.2), libatk1.0-0t64 (>= 2.2.0), libc6 (>= 2.43), libcairo2 (>= 1.6.0), libcanberra0 (>= 0.2), libcolord2 (>= 1.4.5), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.5.0), libfribidi0 (>= 0.19.2), libgbm1 (>= 21.3.0~rc1), libgl1, libgles2, libglib2.0-0t64 (>= 2.83.0), libgnome-desktop-4-2t64 (>= 3.17.92), libgraphene-1.0-0 (>= 1.10.0), libgudev-1.0-0 (>= 238), libharfbuzz0b (>= 0.6.0), libinput10 (>= 1.31.0), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.45.5), libpangocairo-1.0-0 (>= 1.18.0), libpipewire-0.3-0t64 (>= 1.6.1), libpixman-1-0 (>= 0.18.0), libstartup-notification0 (>= 0.11), libsystemd0 (>= 226), libudev1 (>= 238), libwacom9 (>= 2.0.0), libwayland-server0 (>= 1.26), libx11-6 (>= 2:1.7.0), libx11-xcb1, libxau6 (>= 1:1.0.11), libxcb-res0 (>= 1.10), libxcb1, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxext6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 1.0.0), libxkbregistry0 (>= 1.0.0), libxrandr2 (>= 2:1.2.99.3)
+Breaks: gnome-kiosk (<< 51.0~), gnome-shell (<< 51.0~), xwayland (<< 2:23.1.0)
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: libs
+Filename: pool/main/m/mutter/libmutter-51-0_51.2-1~hero1_amd64.deb
+Size: 1696828
+SHA256: 71e0253933803c0882c59fff231370a0dbe2e7bfbf2e967c32d9dcf80bdb16d2
+SHA1: 2e053540824d479a543132156a464f4f79f3ced1
+MD5sum: ecc1ebf0106d1ac85e445b7e03839d86
+Description: window manager library from the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the window manager shared library, used by mutter
+ itself, and gnome-shell.
+
+Package: libmutter-51-dev
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 5838
+Depends: gir1.2-mutter-51 (= 51.2-1~hero1), gnome-settings-daemon-dev, gobject-introspection, gsettings-desktop-schemas-dev (>= 51~alpha), libatk1.0-dev, libcairo2-dev, libcanberra-dev, libcolord-dev, libdisplay-info-dev (>= 0.2), libdrm-dev (>= 2.4.118), libeis-dev (>= 1.3.901), libegl1-mesa-dev, libgbm-dev (>= 21.3), libgles-dev, libglib2.0-dev (>= 2.76), libgnome-desktop-4-dev, libgraphene-1.0-dev, libinput-dev (>= 1.31.0), liblcms2-dev, libmutter-51-0 (= 51.2-1~hero1), libpango1.0-dev, libpipewire-0.3-dev (>= 1.6.0), libsysprof-capture-4-dev (>= 3.40.1), libstartup-notification0-dev, libsystemd-dev, libwayland-dev (>= 1.26), libx11-dev, libx11-xcb-dev, libxcb-res0-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxi-dev, libxinerama-dev, libxkbcommon-dev, libxrandr-dev, libc6 (>= 2.34)
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: libdevel
+Filename: pool/main/m/mutter/libmutter-51-dev_51.2-1~hero1_amd64.deb
+Size: 458408
+SHA256: 21c4b0a98357cd113e31e8cea1dc59d9798cece7eb1eed73a9aaccf3e2b23609
+SHA1: b8bcd3ada65151dc23dabe7e48c7dbe8a4d975b1
+MD5sum: 24cc7b30eeb8018c6c0099178c66c061
+Description: Development files for the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the development files.
+
+Package: libmutter-test-51
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 206
+Depends: libmutter-51-0 (= 51.2-1~hero1), mutter (= 51.2-1~hero1), gir1.2-gdesktopenums-3.0 (>= 51~rc), gir1.2-gobject-2.0, gir1.2-mutter-51 (= 51.2-1~hero1), gir1.2-xfixes-4.0, gir1.2-xlib-2.0, libc6 (>= 2.38), libcairo2 (>= 1.14.0), libevdev2 (>= 0.9.1), libglib2.0-0t64 (>= 2.80.0), libgudev-1.0-0 (>= 238), libumockdev0 (>= 0.8), libwayland-client0 (>= 1.26), libxcb1, libxext6
+Provides: gir1.2-metatest-51
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: libs
+Filename: pool/main/m/mutter/libmutter-test-51_51.2-1~hero1_amd64.deb
+Size: 68868
+SHA256: ef42f0e91b40d6e874219b137f20bff62a2d9857dc0f8a0dfb5be17bd370df33
+SHA1: 314afc150f661322b596813049f073906f7deaf4
+MD5sum: 4e0ad8ec25e5e8f5bc708d3ab0fdd4d5
+Description: Test helper library for GNOME's window manager library
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ This package contains a private library used by the automated tests for
+ mutter and gnome-shell. It should not be used by non-GNOME packages.
+
+Package: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 215
+Depends: adwaita-icon-theme, gnome-settings-daemon-common, gsettings-desktop-schemas (>= 51~rc), mutter-common (>= 51.2), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libmutter-51-0 (>= 49.0)
+Suggests: gnome-control-center, xdg-user-dirs
+Breaks: mutter-common (<< 48~beta)
+Replaces: mutter-common (<< 48~beta)
+Provides: x-window-manager
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: x11
+Filename: pool/main/m/mutter/mutter_51.2-1~hero1_amd64.deb
+Size: 153812
+SHA256: 3dd4652387ade027a35765012040fa1ea13102cd6dad8665f1c040ca36905987
+SHA1: 39ff14a2176eafcc319ce3015e2cd6059eace14f
+MD5sum: fe7b8659fa90667d6764d5e77e2c1f75
+Description: Example window manager using GNOME's window manager library
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the mutter executable. It can be used as a
+ standalone window manager, but is primarily intended for debugging.
+Commands: mutter
+
+Package: mutter-51-tests
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 22992
+Depends: at-spi2-core, gir1.2-glib-2.0, dbus-daemon, dmz-cursor-theme, libglib2.0-bin, libmutter-51-0 (= 51.2-1~hero1), libmutter-test-51 (= 51.2-1~hero1), mutter (= 51.2-1~hero1), pipewire (>= 1.6.0), python3, python3-gi, python3-dbus, python3-dbusmock, umockdev, wireplumber, xauth, xwayland (>= 2:23.1.0), zenity, libc6 (>= 2.38), libcairo2 (>= 1.12.0), libcolord2 (>= 1.4.5), libei1 (>= 1.3.901), libevdev2 (>= 0.9.1), libgbm1 (>= 21.3.0~rc1), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-3-0t64 (>= 3.23.0), libpipewire-0.3-0t64 (>= 1.6.1), libwayland-client0 (>= 1.26), libwayland-cursor0 (>= 1.26), libwayland-server0 (>= 1.26), libx11-6, libxext6, libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.2.99.3)
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: x11
+Filename: pool/main/m/mutter/mutter-51-tests_51.2-1~hero1_amd64.deb
+Size: 2843044
+SHA256: 40fa00d1b6c352a0e14c520e1fb0a24bf58d7b91552989b602c76775e5aabcec
+SHA1: 6b30b2ee4a717d79d3c85f202d95dc47927da8f7
+MD5sum: 26673271ccbf94aac4ec80eb3d82da93
+Description: Tests for GNOME's window manager library
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains test programs, designed to be run as part of a
+ regression testsuite.
+
+Package: mutter-common
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 3911
+Depends: python3:any, dconf-gsettings-backend | gsettings-backend
+Breaks: libmutter-10-0 (<< 49~), libmutter-11-0 (<< 49~), libmutter-12-0 (<< 49~), libmutter-13-0 (<< 49~), libmutter-14-0 (<< 49~), libmutter-15-0 (<< 49~), libmutter-16-0 (<< 49~), libmutter-17-0 (<< 50~), magpie-common (<< 0.9.3-0ubuntu8~)
+Replaces: magpie-common (<< 0.9.3-0ubuntu8~)
+Multi-Arch: foreign
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: misc
+Filename: pool/main/m/mutter/mutter-common_51.2-1~hero1_all.deb
+Size: 500248
+SHA256: 9e2b91928abb2c30442dbc520ddaafeb17d1aab8b48af6655df14c59d0d2a8c6
+SHA1: 2ad5c789efc506247f0870fe447219341bde6b1b
+MD5sum: 91c034662b4e07a62b8cd63a470756b8
+Description: shared files for the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the shared files.
+Commands: gnome-service-client
+
+Package: mutter-common-bin
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 157
+Depends: gir1.2-glib-2.0, python3-gi, python3:any, libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.22.0), libx11-6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4)
+Suggests: python3-argcomplete
+Breaks: libmutter-17-0 (<< 50~), mutter (<< 48.1~)
+Replaces: mutter (<< 48.1~)
+Multi-Arch: foreign
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: misc
+Filename: pool/main/m/mutter/mutter-common-bin_51.2-1~hero1_amd64.deb
+Size: 48136
+SHA256: 4c48ce5a518d1859c8b56bf3155f4210b285651f4fd7d4a3134928c7caa0e0c0
+SHA1: 002ceed225849a926ee26417ace7214ae5730487
+MD5sum: b561eb4d22d21157ff5ed334e1632a45
+Description: shared programs for the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the program files which are used for the libraries
+ and others.
+Commands: gdctl
+
+Package: mutter-dev-bin
+Source: mutter
+Version: 51.2-1~hero1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 321
+Depends: libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libei1 (>= 1.3.901), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.22.0), libpipewire-0.3-0t64 (>= 1.6.1), libxkbcommon0 (>= 0.5.0)
+Multi-Arch: foreign
+Homepage: https://mutter.gnome.org/
+Priority: optional
+Section: devel
+Filename: pool/main/m/mutter/mutter-dev-bin_51.2-1~hero1_amd64.deb
+Size: 101708
+SHA256: df75f37208c65cb9a3c4b3edd167f1d14d225156bae5058f86974b18b669366f
+SHA1: 80c74538a105f4c8a391f7f00b6b6ebcc16b683c
+MD5sum: e7fe67768d8678dfbd5451a20c39358c
+Description: Development programs for the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the Mutter Development Kit.
 
 Package: parakeet-cli
 Source: parakeet-cpp
