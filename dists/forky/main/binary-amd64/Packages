@@ -1,5 +1,5 @@
 Package: ghostty
-Version: 1.4.0-21
+Version: 1.4.0-22
 Architecture: amd64
 Maintainer: Ronny Rentner <debian@ronny-rentner.de>
 Installed-Size: 38414
@@ -8,11 +8,11 @@ Provides: x-terminal-emulator
 Homepage: https://ghostty.org/
 Priority: optional
 Section: utils
-Filename: pool/main/g/ghostty/ghostty_1.4.0-21_amd64.deb
-Size: 19129644
-SHA256: f0d33e0d35faf130d50fd8d1dca951140ed0ac65bc47b99ec0afa866de4d1113
-SHA1: dc5ab9c30db0704019081412a5b1c0eab8c6a037
-MD5sum: 0dcf6f05558a387733c1ac3da7af31de
+Filename: pool/main/g/ghostty/ghostty_1.4.0-22_amd64.deb
+Size: 19130656
+SHA256: 79ca30127bf89b57829192bf922b83f3c4d6dcc8a6997182ca013b804956e699
+SHA1: 4297a3f94d767dbb749c9ddf504984c9daef1b88
+MD5sum: ebd26185c9d53a4afeb48a29e3899cdd
 Description: Fast, feature-rich, and cross-platform terminal emulator
  Ghostty is a terminal emulator that differentiates itself by being fast,
  feature-rich, and native. While there are many excellent terminal emulators
